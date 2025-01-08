@@ -1,4 +1,4 @@
-Welcome to the Trailmakers Racing wiki!
+# Welcome to the Trailmakers Racing wiki!
 
 This wiki is intended to act as a guide to creating competitive racing vehicles in the game [Trailmakers](https://store.steampowered.com/app/585420/Trailmakers/)
 
