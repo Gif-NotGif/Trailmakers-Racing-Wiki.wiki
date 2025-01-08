@@ -24,3 +24,9 @@ Selecting the right engine or propulsion system is critical. Thrusters and prope
 Downforce helps maintain traction and control by keeping the vehicle grounded. Insufficient downforce may result in loss of steering or instability at high speeds, while excessive downforce can create unnecessary drag, reducing speed. Striking the right balance is key to optimizing performance.
 
 By carefully considering these factors, you can build a car that excels in both speed and control, delivering high performance on the track.
+
+# Join the Racing Community!
+We are a community of competitive racers in Trailmakers, where competition and collaboration thrive.
+[![X](https://github.com/user-attachments/assets/a10124f5-ef71-4974-aab0-2023f20e8147)](https://discord.gg/PVnyQ9DHZv)
+https://discord.gg/PVnyQ9DHZv
+
