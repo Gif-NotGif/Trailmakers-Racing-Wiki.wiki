@@ -7,7 +7,7 @@
 
 When designing a competitive vehicle, there are four key factors to consider:
 
-**Aerodynamics**
+[**Aerodynamics**](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Aerodynamics)
 
 Minimizing exposed surfaces is crucial for reducing drag. Aim to have as few protrusions as possible, filling any gaps where applicable. Any surfaces that must remain exposed should be optimized for aerodynamics, with streamlined shapes like 1x4 slopes being the most effective.
 
