@@ -3,6 +3,10 @@
 > [!TIP]
 > This wiki is intended to act as a guide to creating competitive racing vehicles in the game [Trailmakers](https://store.steampowered.com/app/585420/Trailmakers/)
 
+By following this guide, you can learn how to create a vehicle capable of **contending with world record holders**.
+
+<img src="https://github.com/user-attachments/assets/c1110eac-6493-4c60-9e91-98085da600b4" width=50% height=50%>
+
 # Building Guide
 
 When designing a competitive vehicle, there are four key factors to consider:
