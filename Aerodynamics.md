@@ -34,4 +34,3 @@ Some longer aerodynamic blocks, such as the 1x3 or 1x4, can be oriented downward
 | The car below has poor aerodynamics. Note the number of arrows displayed:| This car has much better aerodynamics. Notice the car has far fewer exposed surfaces, and every exposed surface is using a 1x4 slope|
 | -------- | ------- |
 | ![image](https://github.com/user-attachments/assets/0965985a-d88c-456c-ba6b-458a22ad316b)  | ![image](https://github.com/user-attachments/assets/a6a4306d-57b3-4e4a-92b6-3905e8e4dd26)
-   |
