@@ -28,5 +28,3 @@ By carefully considering these factors, you can build a car that excels in both 
 # Join the Racing Community!
 We are a community of competitive racers in Trailmakers, where competition and collaboration thrive.
 [![X](https://github.com/user-attachments/assets/a10124f5-ef71-4974-aab0-2023f20e8147)](https://discord.gg/PVnyQ9DHZv)
-https://discord.gg/PVnyQ9DHZv
-
