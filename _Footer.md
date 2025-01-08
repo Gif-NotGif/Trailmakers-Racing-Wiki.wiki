@@ -1,4 +1,1 @@
-Join our Discord Server!
-
-
-https://discord.gg/aZwHhXmH
+Join our [Discord Server](https://discord.gg/aZwHhXmH)!
