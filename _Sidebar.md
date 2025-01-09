@@ -9,6 +9,8 @@
 ## Advanced
 ### [Logic](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Logic)
 
+***
+
 ## Examples
 [0 Core](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Examples#0-core)
 [1 Core](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Examples#1-core)
