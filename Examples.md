@@ -1,1 +1,12 @@
-WIP
+
+## 0 Core
+
+## 1 Core
+
+## 5 Core
+
+## 10 Core
+
+## 30 Core
+
+## ∞ Core
