@@ -13,19 +13,29 @@ When designing a competitive vehicle, there are four key factors to consider:
 
 [**Aerodynamics**](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Aerodynamics)
 
-Minimizing exposed surfaces is crucial for reducing drag. Aim to have as few protrusions as possible, filling any gaps where applicable. Any surfaces that must remain exposed should be optimized for aerodynamics, with streamlined shapes like 1x4 slopes being the most effective.
+All blocks have aerodynamic properties. Enabling the aerodynamics view will let you view these. In general, red arrows are slow and green arrows are fast -though this does not tell the whole story. _**Minimizing exposed surfaces is extremely crucial for reducing drag.**_ Aim to have as few protrusions as possible, filling any gaps where applicable. Any surfaces that must remain exposed should be optimized for aerodynamics, with _**streamlined shapes like 1x4 slopes being the most effective.**_
+
+![image](https://github.com/user-attachments/assets/fab9e531-d858-4c24-9d2b-8b65faa504d2)
 
 [**Weight**](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Weight)
 
-A lighter vehicle allows for faster acceleration, making weight reduction essential. Equally important is weight distribution—too much weight at the front will cause understeer, while too much weight at the rear leads to oversteer. Strive for a balanced center of mass to ensure optimal handling and control.
+A lighter vehicle allows for faster acceleration, making weight reduction essential. Equally important is weight distribution—**too much weight at the front will cause understeer**, while _**too much weight at the rear leads to oversteer**_. Strive for a balanced center of mass to ensure optimal handling and control.
+
+<img src="https://github.com/user-attachments/assets/fe97f4ab-f726-4c65-9200-ccdb02f81732" width=50% height=50%>
 
 [**Thrust and Power**](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Thrust-and-Power)
 
-Selecting the right engine or propulsion system is critical. Thrusters and propellers generally provide more power than traditional engines, but even among thrusters, power can vary significantly. It’s important to choose a propulsion system that efficiently utilizes power cores while balancing thrust, weight, and size.
+Selecting the right engine or propulsion system is critical. _**Thrusters and propellers generally provide more power than traditional engines**_, but even among thrusters, power can vary significantly. It’s important to choose a propulsion system that efficiently utilizes power cores while balancing thrust, weight, and size. It may be helpful to refer to the table below:
+
+![image](https://github.com/user-attachments/assets/38c078a3-f35f-4b3c-af75-d23bca1c00de)
 
 [**Downforce**](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce)
 
-Downforce helps maintain traction and control by keeping the vehicle grounded. Insufficient downforce may result in loss of steering or instability at high speeds, while excessive downforce can create unnecessary drag, reducing speed. Striking the right balance is key to optimizing performance.
+Downforce helps maintain traction and control by keeping the vehicle grounded. Insufficient downforce may result in loss of steering or instability at high speeds, while _**excessive downforce can create unnecessary drag, reducing speed**_. _**Adding downforce to the front of a car will make turning faster**_, _**while adding downforce to the rear of a car will prevent spinning out**_. Striking the right balance is key to optimizing performance. 
+
+| Front Downforce | Rear Downforce | Balanced Downforce |
+|-----------------|----------------|--------------------|
+|![image](https://github.com/user-attachments/assets/475f415b-0ae5-4a0b-8d80-c65dc61a77ac)|![image](https://github.com/user-attachments/assets/a0dafc62-b4d9-400f-9b46-1a8339532aed) |![image](https://github.com/user-attachments/assets/f4a373ac-c345-4d1f-ab2b-4e3ce1c5e3e8) |
 
 By carefully considering these factors, you can build a car that excels in both speed and control, delivering high performance on the track.
 
