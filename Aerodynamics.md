@@ -50,9 +50,6 @@ When optimizing your builds for speed and efficiency, these aerodynamic pieces s
 3. Wedge 1x3 – Not as good as the other two, but still okay
 
 # Tips
-> [!NOTE]
-> This section is a work in progress
-
 ### Filling Gaps
 When designing lightweight and efficient vehicles, filling gaps without adding unnecessary weight is essential. It is best to use the lightest blocks possible to get the job done. The following blocks are great options:
 
@@ -66,7 +63,7 @@ When designing lightweight and efficient vehicles, filling gaps without adding u
 ### Improve Wheel Aerodymanics
 Though wheels generally have decent aerodynamic properties on their own, they can be greatly improved. 
 
-Shield blocks can be used in front of wheels to reduce drag, as well as to fill in gaps underneath wheels to eliminate drag entirely. This works, because they have a small enough hitbox to avoid collisions with the ground.
+Shield blocks can be used in front of wheels to reduce drag, as well as to fill in gaps underneath wheels to eliminate drag entirely. This works because they have a small enough hitbox to avoid collisions with the ground, while still taking up the space of a full size block.
 
 |No Shields|With Shields|
 |-------|-------|
