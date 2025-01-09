@@ -10,4 +10,4 @@
 
 ## Examples
 
-## Discord
+[![image](https://github.com/user-attachments/assets/3fdfa76e-0639-4973-98f6-f5d5d77e75b2)](https://discord.com/invite/PVnyQ9DHZv)
