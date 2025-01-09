@@ -1,6 +1,11 @@
 # Aerodymanics
+
+All blocks have aerodynamic properties. Enabling the aerodynamics view will let you view these. In general, red arrows are slow and green arrows are fast -though this does not tell the whole story. _**Minimizing exposed surfaces is extremely crucial for reducing drag.**_ Aim to have as few protrusions as possible, filling any gaps where applicable. Any surfaces that must remain exposed should be optimized for aerodynamics, with _**streamlined shapes like 1x4 slopes being the most effective.**_
+
+![image](https://github.com/user-attachments/assets/fab9e531-d858-4c24-9d2b-8b65faa504d2)
+
 > [!TIP]
-> Minimizing exposed surfaces is crucial for reducing drag. Aim to have as few protrusions as possible, filling any gaps where applicable. Any surfaces that must remain exposed should be optimized for aerodynamics, with streamlined shapes like 1x4 slopes being the most effective.
+> **Even if your vehicle has nothing but green arrows, that doesn't mean it will be fast. Having _FEWER_ arrows is _MUCH_ better than having green arrows.**
 ## Key Benefits of Aerodynamic Blocks
 **1. Increase Vehicle Speed**
 
@@ -35,7 +40,13 @@ Some longer aerodynamic blocks, such as the 1x3 or 1x4, can be oriented downward
 | -------- | ------- |
 | ![image](https://github.com/user-attachments/assets/0965985a-d88c-456c-ba6b-458a22ad316b)  | ![image](https://github.com/user-attachments/assets/a6a4306d-57b3-4e4a-92b6-3905e8e4dd26)
 
-# Advanced Aerodynamic Building Techniques
-
+# Effective Aerodynamic pieces
 _WIP:_
 _touch on rounded corner pieces_
+_mention shields and other pieces to fill small areas_
+
+# Tips
+_WIP:_
+_Demonstrate good blocks to fill gaps (lightweight pieces such as spoilers and fenders, and lights to fill in small gaps_
+_shields in between tires underneath, or in front underneath_
+
