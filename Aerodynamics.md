@@ -5,7 +5,7 @@ All blocks have aerodynamic properties. Enabling the aerodynamics view will let 
 ![image](https://github.com/user-attachments/assets/fab9e531-d858-4c24-9d2b-8b65faa504d2)
 
 > [!TIP]
-> **Even if your vehicle has nothing but green arrows, that doesn't mean it will be fast. Having _FEWER_ arrows is _MUCH_ better than having green arrows.**
+> **Even if your vehicle has nothing but green arrows, that doesn't mean it will be fast. Having _FEWER_ arrows is _MUCH_ better than just having green arrows.**
 ## Key Benefits of Aerodynamic Blocks
 **1. Increase Vehicle Speed**
 
