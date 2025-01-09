@@ -68,4 +68,4 @@ Shield blocks can be used in front of wheels to reduce drag, as well as to fill 
 |No Shields|With Shields|
 |-------|-------|
 | ![image](https://github.com/user-attachments/assets/5a8adf9a-ba41-4bfc-bcd4-45ab2f2af47d)|![image](https://github.com/user-attachments/assets/d287ef27-5668-4621-957e-9ac8e780b35e)|
-|Note the worse aerodynamics and an additional set of rear arrows| Much better aerodynamics. The rear tire doesn't have ANY exposed surfaces|
+|Note the worse aerodynamics and an additional set of rear arrows| Much better aerodynamics **and** The rear tire doesn't have ANY exposed surfaces|
