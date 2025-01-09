@@ -9,7 +9,9 @@
 ## Advanced
 ### [Logic](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Logic)
 
-## [Examples](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Examples)
+## Examples
+### [Vanilla Vehicles](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Examples#vanilla-vehicles)
+### [Glitched Vehicles](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Examples#glitched-vehicles)
 
 ## Resources
 ### [Parts and Construction Catalog](https://steamcommunity.com/sharedfiles/filedetails/?id=2675367781)
