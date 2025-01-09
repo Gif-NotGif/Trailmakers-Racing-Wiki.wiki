@@ -1,14 +1,18 @@
 
-## 0 Core
+# Vanilla Vehicles
 
-## 1 Core
+### 0 Core
 
-## 5 Core
+### 1 Core
 
-## 10 Core
+### 5 Core
 
-## 15 Core
+### 10 Core
 
-## 30 Core
+### 15 Core
 
-## ∞ Core
+### 30 Core
+
+### ∞ Core
+
+# Glitched Vehicles
