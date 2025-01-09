@@ -41,16 +41,34 @@ Some longer aerodynamic blocks, such as the 1x3 or 1x4, can be oriented downward
 | ![image](https://github.com/user-attachments/assets/0965985a-d88c-456c-ba6b-458a22ad316b)  | ![image](https://github.com/user-attachments/assets/a6a4306d-57b3-4e4a-92b6-3905e8e4dd26)
 
 # Effective Aerodynamic pieces
-> [!NOTE]
-> This section is a work in progress
+When optimizing your builds for speed and efficiency, these aerodynamic pieces stand out as the most effective:
 
-_touch on rounded corner pieces_
-_mention shields and other pieces to fill small areas_
+![image](https://github.com/user-attachments/assets/e8f6c0cd-5bcb-44a7-893e-d0645d723717)
+
+1. Wedge 4x1 – The most effective option, offers excellent drag reduction.
+2. Rounded Corner 1x2 – This may not _look_ like the most effective piece, but it offers more drag reduction than even the 1x3
+3. Wedge 1x3 – Not as good as the other two, but still okay
 
 # Tips
 > [!NOTE]
 > This section is a work in progress
 
-_Demonstrate good blocks to fill gaps (lightweight pieces such as spoilers and fenders, and lights to fill in small gaps_
-_shields in between tires underneath, or in front underneath_
+### Filling Gaps
+When designing lightweight and efficient vehicles, filling gaps without adding unnecessary weight is essential. It is best to use the lightest blocks possible to get the job done. The following blocks are great options:
 
+![image](https://github.com/user-attachments/assets/82a29ff2-a9dc-476a-b549-397c380f92be)
+
+| |Spoiler|Small Fender|Ski|Inverted Rounded Corner|Frame Pieces| Light Panel
+|-------|-------|-------|-------|-------|-------|-------|
+| Weight | 0.1kg | 0.4kg | 0.2kg |  0.2kg| 0.3kg | 0.3kg |
+|Dimensions| 2x4 | 2x3 | 1x4|1x2| 1x2 | 1x1 |
+
+### Improve Wheel Aerodymanics
+Though wheels generally have decent aerodynamic properties on their own, they can be greatly improved. 
+
+Shield blocks can be used in front of wheels to reduce drag, as well as to fill in gaps underneath wheels to eliminate drag entirely. This works, because they have a small enough hitbox to avoid collisions with the ground.
+
+|No Shields|With Shields|
+|-------|-------|
+| ![image](https://github.com/user-attachments/assets/5a8adf9a-ba41-4bfc-bcd4-45ab2f2af47d)|![image](https://github.com/user-attachments/assets/d287ef27-5668-4621-957e-9ac8e780b35e)|
+|Note the slightly worse aerodynamics and an additional set of rear arrows| Much better aerodynamics. The rear tire doesn't have ANY exposed surfaces|
