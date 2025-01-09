@@ -29,7 +29,7 @@ The more surfaces exposed to airflow, the more drag your vehicle will experience
 
 **- Fill in Gaps & Avoid Protrusions**
 
-Gaps and jutting pieces create turbulence, slowing your vehicle down. By filling in gaps and ensuring that no parts stick out unnecessarily, you can minimize drag and keep your vehicle sleek.
+Gaps and jutting pieces create drag, slowing your vehicle down. By filling in gaps and ensuring that no parts stick out unnecessarily, you can minimize drag and keep your vehicle sleek.
 
 **- Leverage Downforce for Stability**
 
