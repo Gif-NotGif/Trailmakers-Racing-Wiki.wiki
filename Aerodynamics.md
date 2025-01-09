@@ -41,12 +41,16 @@ Some longer aerodynamic blocks, such as the 1x3 or 1x4, can be oriented downward
 | ![image](https://github.com/user-attachments/assets/0965985a-d88c-456c-ba6b-458a22ad316b)  | ![image](https://github.com/user-attachments/assets/a6a4306d-57b3-4e4a-92b6-3905e8e4dd26)
 
 # Effective Aerodynamic pieces
-_WIP:_
+> [!NOTE]
+> This section is a work in progress
+
 _touch on rounded corner pieces_
 _mention shields and other pieces to fill small areas_
 
 # Tips
-_WIP:_
+> [!NOTE]
+> This section is a work in progress
+
 _Demonstrate good blocks to fill gaps (lightweight pieces such as spoilers and fenders, and lights to fill in small gaps_
 _shields in between tires underneath, or in front underneath_
 
