@@ -1,6 +1,6 @@
 # Welcome to the Trailmakers racing wiki!
 
-> [!TIP]
+> [!NOTE]
 > This wiki is intended to act as a guide to creating competitive racing vehicles in the game [Trailmakers](https://store.steampowered.com/app/585420/Trailmakers/)
 
 By following this guide, you can learn how to create a vehicle capable of **contending with world record holders**.
