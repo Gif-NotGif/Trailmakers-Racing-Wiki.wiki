@@ -17,7 +17,12 @@ Blocks such as the **Spoiler**, **Rear Wing**, **Supercar Spoiler**, and **Front
 These are best placed at the front and rear of your vehicle, making sure to balance the downforce they produce. Static aero blocks are less powerful than active aero blocks, but do not produce as much drag - thus allowing a higher top speed.
 
 > [!WARNING]
-> Make sure your downforce blocks are not blocked on the top or bottom face. Doing so will prevent the blocked section from producing downforce. For example, if a 2x4 spoiler has a 1x2 section blocked on the top face, it will produce 25% less downforce.
+> Make sure your downforce blocks are not blocked on the top or bottom face. Doing so will prevent the blocked section from producing downforce. For example, if a 2x4 spoiler has a 1x2 section blocked on the top face, it will produce 25% less downforce. 
+
+| This spoiler produces the full amount of downforce | This spoiler will produce 25% less downforce | This spoiler will not produce any downforce |
+|--|--|--|
+|![image](https://github.com/user-attachments/assets/cc891e0b-e238-405e-9d71-e37053fb79ec) | ![image](https://github.com/user-attachments/assets/edde6adb-dad4-4f36-8826-e376017168df) | ![image](https://github.com/user-attachments/assets/548e9e62-f3cd-451f-b00b-23737bc3d207) |
+
 
 ## Active Aero
 
