@@ -1,5 +1,3 @@
-# Aerodymanics
-
 All blocks have aerodynamic properties. Enabling the aerodynamics view will let you view these. In general, red arrows are slow and green arrows are fast -though this does not tell the whole story. _**Minimizing exposed surfaces is extremely crucial for reducing drag.**_ Aim to have as few protrusions as possible, filling any gaps where applicable. Any surfaces that must remain exposed should be optimized for aerodynamics, with _**streamlined shapes like 1x4 slopes being the most effective.**_
 
 ![image](https://github.com/user-attachments/assets/fab9e531-d858-4c24-9d2b-8b65faa504d2)
