@@ -23,7 +23,7 @@ A lighter vehicle allows for faster acceleration, making weight reduction essent
 
 <img src="https://github.com/user-attachments/assets/fe97f4ab-f726-4c65-9200-ccdb02f81732" width=50% height=50%>
 
-### [**Engines and Thrust**](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Thrust-and-Power)
+### [**Engines and Thrust**](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki#engines-and-thrust)
 
 Selecting the right engine or propulsion system is critical. _**Thrusters and propellers generally provide more power than traditional engines**_, but even among thrusters, power can vary significantly. It’s important to choose a propulsion system that efficiently utilizes power cores while balancing thrust, weight, and size. It may be helpful to refer to the table below:
 
