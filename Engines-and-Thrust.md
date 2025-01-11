@@ -5,7 +5,7 @@ Your vehicle needs engines to move. Some engine types are more efficient than ot
 These engines are provided right out of the box, and can easily be included in any build. These are typically the only engines to be considered "glitchless".
 
 ## Ground Propulsion Systems
-These engines provide power directly to the wheels, and only work when in contact with the ground. These engine types usually have huge acceleration when compared to thrust-based engines, but have a comparatively low top speed. These engines include:
+These engines provide power directly to the wheels, and only work when in contact with the ground. These engine types usually have huge acceleration when compared to thrust-based engines, but have a comparatively low top speed.
 
 ![image](https://github.com/user-attachments/assets/55f09341-f9b3-406d-8a65-47baa4a2b5c0)
 
