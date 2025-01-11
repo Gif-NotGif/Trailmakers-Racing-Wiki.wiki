@@ -14,8 +14,10 @@ Blocks such as the **Spoiler**, **Rear Wing**, **Supercar Spoiler**, and **Front
 
 ![image](https://github.com/user-attachments/assets/a6bb64d0-7b9b-40aa-af48-5fec8e8d3572)
 
-These are best placed at the front and rear of your vehicle, making sure to balance the downforce they produce. 
+These are best placed at the front and rear of your vehicle, making sure to balance the downforce they produce. Static aero blocks are less powerful than active aero blocks, but do not produce as much drag - thus allowing a higher top speed.
 
+> [!WARNING]
+> Make sure your downforce blocks are not blocked on the top or bottom face. Doing so will prevent the blocked section from producing downforce. For example, if a 2x4 spoiler has a 1x2 section blocked on the top face, it will produce 25% less downforce.
 
 ## Active Aero
 
@@ -23,7 +25,9 @@ The second category of downforce is provided by 'active' aerodynamic blocks. The
 
 ![image](https://github.com/user-attachments/assets/ffa1c486-aee5-4f6b-a044-74a6da282d7e)
 
-Active aero can either be used alone, or in conjunction with static aero. Active aero is very powerful, since it can be lowered or increased as needed. There are several techniques you can take advantage of when using active aero:
+Active aero can either be used alone, or in conjunction with static aero. Active aero is very powerful, since it can be lowered or increased as needed. With these blocks the downforce generated will generally increase as your speed increases, and generate more downforce per block than static aero.
+
+There are several techniques you can take advantage of when using active aero:
 
 * Asymmetric downforce
 This technique involves creating more downforce on one side of the vehicle than the other in order to achieve a faster turn rate. For example, in order to turn to the right, you would activate downforce on the right side of the vehicle and vice versa.
