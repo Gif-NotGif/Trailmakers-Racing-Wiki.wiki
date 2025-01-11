@@ -29,9 +29,7 @@ Choosing the correct engine depends on several factors, but the most important t
 
 It is important to maximize your thrust-to-power-core ratio. Vehicles with higher thrust will both accelerate faster as well as reach a higher top speed before succumbing to the forces of drag. Equally important is your thrust-to-weight ratio. Heavier engines will add to your vehicle's overall weight, making it more difficult to accelerate and hold speed through turns.
 
-
-
-It may be helpful to refer to the table below:
+It may be helpful to refer to the information below to make your engine selection:
 
 Engine | Power Cores | Weight (kg) | In-game Power | Avg Thrust (kg) | Thrust to Power Core | Thrust to Power | Thrust to Weight
 -- | -- | -- | -- | -- | -- | -- | --
@@ -47,6 +45,8 @@ Rocket Thruster | 1 | 9.8 | 60 | 21.425 | 21.43 | 0.357 | 2.19
 
 | ![image](https://github.com/user-attachments/assets/3101ac41-93f7-4e05-94ca-e765c0bb72a9)|![image](https://github.com/user-attachments/assets/86111d43-ce73-4c6d-a1c1-a49ead755a15) |
 |--|--|
+
+As you can see, the best choices are typically either the **Large Jet** or the** Large/Small propellors**. These both provide an incredible amount of thrust compared to other engine types.
 
 # Glitched Engines
 
