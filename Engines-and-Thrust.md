@@ -46,7 +46,7 @@ Rocket Thruster | 1 | 9.8 | 60 | 21.425 | 21.43 | 0.357 | 2.19
 | ![image](https://github.com/user-attachments/assets/3101ac41-93f7-4e05-94ca-e765c0bb72a9)|![image](https://github.com/user-attachments/assets/86111d43-ce73-4c6d-a1c1-a49ead755a15) |
 |--|--|
 
-As you can see, the best choices are typically either the **Large Jet** or the** Large/Small propellors**. These both provide an incredible amount of thrust compared to other engine types.
+As you can see, the best choices are typically either the **Large Jet** or the **Large/Small propellors**. These both provide an incredible amount of thrust compared to other engine types.
 
 # Glitched Engines
 
