@@ -6,6 +6,7 @@
 ### [Downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce)
 ### [Engines and Thrust](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Engines-and-Thrust)
 ### [Weight](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Weight)
+### [Tips and Tricks](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Tips-and-Tricks)
 
 ## Advanced
 ### [Logic](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Logic)
