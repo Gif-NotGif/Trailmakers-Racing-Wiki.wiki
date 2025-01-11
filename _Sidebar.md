@@ -4,7 +4,7 @@
 ## Basics
 ### [Aerodynamics](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Aerodynamics)
 ### [Downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce)
-### [Engines and Thrust](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki#engines-and-thrust)
+### [Engines and Thrust](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Engines-and-Thrust)
 ### [Weight](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Weight)
 
 ## Advanced
