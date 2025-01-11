@@ -1,4 +1,5 @@
 ## [Introduction](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki)
+## [Frequently Asked Questions](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/FAQs)
 
 ## Basics
 ### [Aerodynamics](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Aerodynamics)
