@@ -7,6 +7,8 @@ These engines are provided right out of the box, and can easily be included in a
 ## Ground Propulsion Systems
 These engines provide power directly to the wheels, and only work when in contact with the ground. These engine types usually have huge acceleration when compared to thrust-based engines, but have a comparatively low top speed. These engines include:
 
+![image](https://github.com/user-attachments/assets/55f09341-f9b3-406d-8a65-47baa4a2b5c0)
+
 | Bulldawg engine | Raw engine | Dragon engine |
 |--|--|--|
 | 1 core | 2 cores | 3 cores |
@@ -15,8 +17,6 @@ These engines provide power directly to the wheels, and only work when in contac
 
 > [!TIP]
 > These engines are slower compared to aerodynamic propulsion systems. However, it can be a good strategy to use a single dragon engine alongside aerodynamic systems to help provide high acceleration.
-
-![image](https://github.com/user-attachments/assets/55f09341-f9b3-406d-8a65-47baa4a2b5c0)
 
 ## Aerodynamic Propulsion Systems
 These engines provide thrust, rather than power wheels. They work regardless of whether your vehicle is in contact with the ground. They do not have an inherent top speed, and are instead limited by drag and other external forces. These engines can propel vehicles to supersonic speeds. 
