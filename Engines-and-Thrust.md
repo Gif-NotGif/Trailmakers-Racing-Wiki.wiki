@@ -30,7 +30,7 @@ Choosing the correct engine depends on several factors, but the most important t
 It is important to maximize your thrust-to-power-core ratio. Vehicles with higher thrust will both accelerate faster as well as reach a higher top speed before succumbing to the forces of drag. Equally important is your thrust-to-weight ratio. Heavier engines will add to your vehicle's overall weight, making it more difficult to accelerate and hold speed through turns.
 
 > [!TIP]
-> Some engines take a long time to spin up to full speed. You can get around this by pre-powering them with a small input of 0.05 using a logic block
+> Some engines take a long time to spin up to full speed. You can get around this by "priming" the engines. To achieve this, you can activate them with a small input of ~0.05 using a logic block such as a NOR gate.
 
 It may be helpful to refer to the information below to make your engine selection:
 
