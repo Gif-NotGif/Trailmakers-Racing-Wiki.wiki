@@ -14,7 +14,7 @@ A lighter vehicle allows for faster acceleration, making weight reduction essent
 
 Selecting the right engine or propulsion system is critical. _**Thrusters and propellers generally provide more power than traditional engines**_, but even among thrusters, power can vary significantly. It’s important to choose a propulsion system that efficiently utilizes power cores while balancing thrust, weight, and size.
 
-### [**Downforce**](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce)
+### [**Downforce**](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction)
 
 Downforce helps maintain traction and control by keeping the vehicle grounded. Insufficient downforce may result in loss of steering or instability at high speeds, while _**excessive downforce can create unnecessary drag, reducing speed**_. _**Adding downforce to the front of a car will make turning faster**_, _**while adding downforce to the rear of a car will prevent spinning out**_. Striking the right balance is key to optimizing performance. 
 
