@@ -2,7 +2,7 @@
 ## [Frequently Asked Questions](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/FAQs)
 
 ## Guides
-### [General Construction](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/General-Construction)
+### [Building Guide](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/General-Construction)
 ### [Aerodynamics](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Aerodynamics)
 ### [Downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce)
 ### [Engines and Thrust](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Engines-and-Thrust)
