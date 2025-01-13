@@ -52,3 +52,7 @@ Downforce has a large impact on vehicle stability. A vehicle with front-heavy do
 | Front Downforce | Rear Downforce | Balanced Downforce |
 |-----------------|----------------|--------------------|
 |![image](https://github.com/user-attachments/assets/475f415b-0ae5-4a0b-8d80-c65dc61a77ac)|![image](https://github.com/user-attachments/assets/a0dafc62-b4d9-400f-9b46-1a8339532aed) |![image](https://github.com/user-attachments/assets/f4a373ac-c345-4d1f-ab2b-4e3ce1c5e3e8) |
+
+# Wheels and Traction
+> [!NOTE]
+> This section is a work in progress
