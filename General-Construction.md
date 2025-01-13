@@ -21,8 +21,9 @@ Downforce helps maintain traction and control by keeping the vehicle grounded. I
 By carefully considering these factors, you can build a car that excels in both speed and control, delivering high performance on the track. With this in mind, let's begin constructing a competitive vehicle from the ground up.
 
 # Building Guide
-> [!NOTE]
-> This section is a work in progress
+To follow along with this guide, you can download the example vehicle here
+
+[View Example](../blob/main/Examples/building_guide_example.png)
 
 ## Step 1: Choose a League
 
