@@ -9,7 +9,7 @@ This Wiki is intended for players who already have a basic understanding of game
 
 # Get Started
 
-#### To get started, we recommend starting with our [building guide](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/General-Construction), where you’ll find step-by-step instructions and helpful tips to make your racing career a success. 
+#### To get started, we recommend starting with our [building guide](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Building-Guide), where you’ll find step-by-step instructions and helpful tips to make your racing career a success. 
 
 #### If you have specific questions or need quick answers, check out our [FAQ section](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/FAQs), packed with information to address common issues.
 
