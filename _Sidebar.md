@@ -4,14 +4,10 @@
 ## Guides
 ### [Building Guide](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Building-Guide)
 ### [Aerodynamics](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Aerodynamics)
-### [Downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce)
+### [Downforce and Traction](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction)
 ### [Engines and Thrust](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Engines-and-Thrust)
 ### [Weight](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Weight)
 ### [Tips and Tricks](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Advanced-Tips-and-Tricks)
-
-## Examples
-### [Vanilla Vehicles](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Examples#vanilla-vehicles)
-### [Glitched Vehicles](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Examples#glitched-vehicles)
 
 ## Resources
 ### [Parts and Construction Catalog](https://steamcommunity.com/sharedfiles/filedetails/?id=2675367781)
