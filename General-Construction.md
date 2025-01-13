@@ -29,13 +29,13 @@ By carefully considering these factors, you can build a car that excels in both 
 Decide which league you want your vehicle to race in. Leagues set the power core limits for your vehicle. Based on your selected league, aim to optimize your use of power cores to stay competitive with other vehicles in the same league.
 
 ### Available Leagues:
-- **0 Power Cores**
-- **1 Power Core**
-- **5 Power Cores**
-- **10 Power Cores**
-- **15 Power Cores**
-- **30 Power Cores**
-- **30+ Power Cores**
+- **0 Power Cores** - Bionic League
+- **1 Power Core** - Gokart League
+- **5 Power Cores** - Muscle League
+- **10 Power Cores** - Formula League
+- **15 Power Cores** - Jet League
+- **30 Power Cores** - Super Sonic League
+- **∞ Power Cores** - Space League
 
 ## Step 2: Select a Propulsion System
 
@@ -45,15 +45,17 @@ For this example, we will be using a **propeller-powered car**.
 
 ## Step 3: Lay Out Components
 
-Arrange the core components of your vehicle in the design workspace. Focus on **placement only** at this stage—do not worry about connections yet.
-
+Arrange the core components of your vehicle in the design workspace. Focus on **placement only** at this stage - do not worry about connections yet.
 ### Component Placement Guidelines:
 
 - **Wheels**: Space them far enough apart to ensure stability. Refer to the [Wheels](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction#wheels-and-traction) section for guidance on selecting the proper wheel type.
 - **Cockpit**: Place it near the center of the vehicle, ideally close to the anticipated center of mass. Refer to the [Weight](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Weight) page for guidance on the most efficient cockpit selections.
 - **Spoilers**: Add spoilers at the front and rear of the vehicle. Refer to the [Downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce) page for detailed guidance.
 - **Control Surfaces**: Include elements like ailerons and fins. Check the [Downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce) page for additional details.
-- **Engines**: Position engines strategically to ensure balanced thrust. For more information, refer to the [Engines and Thrust](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Engines-and-Thrust) page.
+- **Engines**: Position engines strategically to ensure balanced thrust. For more information, refer to the [Engines and Thrust]
+(https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Engines-and-Thrust) page.
+
+![image](https://github.com/user-attachments/assets/b10af722-6b51-4d61-b715-16b0f63ae2cc)
 
 ## Step 4: Build the Chassis
 
@@ -64,6 +66,8 @@ Connect all components using efficient, lightweight parts. For additional guidan
 - **Ensure Proper Weight Distribution**: Balance the weight of your vehicle to maximize stability during races.
 - **Streamline the Design**: Minimize exposed surfaces to reduce drag and enhance aerodynamics.
 
+![image](https://github.com/user-attachments/assets/2a262aa6-f5a4-409a-b42f-5cb2577653ec)
+
 ## Step 5: Add Aerodynamics
 
 Enhance your vehicle's speed and efficiency by reducing drag through careful aerodynamic design.
@@ -73,6 +77,8 @@ Enhance your vehicle's speed and efficiency by reducing drag through careful aer
 - **Use 1x4 Slope Pieces:** Apply 1x4 slope pieces on all exposed surfaces to minimize drag and improve airflow.
 
 By streamlining the vehicle's shape, you can significantly boost performance and maintain higher speeds during races.
+
+![image](https://github.com/user-attachments/assets/b0034354-980c-4357-a6a4-ba2d69fa57fb)
 
 ## Step 6: Tuning
 
