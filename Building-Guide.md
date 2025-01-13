@@ -100,8 +100,6 @@ Fine-tune your vehicle to achieve peak performance on the track.
 - **Iterate:** Don’t hesitate to revisit earlier steps to make adjustments based on test results.
 - **Experiment:** Explore different engine setups, aerodynamic configurations, and chassis layouts for varied performance outcomes.
 
-With these final tweaks, your vehicle will be ready to compete in any league. Good luck!
-
 # Troubleshooting
 Explore our [FAQs section](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/FAQs) for solutions to common questions, or join our [Discord community](https://discord.com/invite/PVnyQ9DHZv) where we’re happy to provide personalized assistance!
 
