@@ -16,6 +16,11 @@ Aerodynamic blocks are also lighter compared to full Frame blocks. Unit for unit
 **3. Mechanical Configurations**
 
 The sloped or curved surfaces of aerodynamic blocks can restrict certain connections, which can be helpful when you need to create tight, precise mechanical setups. The restricted surface area ensures that connections are only made where you want them, offering better control over your vehicle's design.
+
+**4. Create Downforce**
+
+Aerodynamic components, particularly 1x4 slopes, generate downforce based on your speed. By angling all the pieces downward, they collectively create a net downforce. To minimize this effect, consider staggering the orientation of your pieces. This helps ensure that the forces counteract each other for a more balanced result.
+
 ## How to Use Aerodynamic Blocks Effectively
 **- Orient Slopes Forward**
 
