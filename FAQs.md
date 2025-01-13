@@ -1,7 +1,3 @@
-> [!NOTE]
-> This page is a work in progress
-
-
 Use this guide to address common issues you may encounter with your vehicle.
 
 ### **Understeer**
