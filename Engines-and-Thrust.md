@@ -23,6 +23,8 @@ These engines provide thrust, rather than power wheels. They work regardless of 
 
 ![image](https://github.com/user-attachments/assets/9f275e01-1caf-49ca-ad6b-b090bdb9bb1f)
 
+When using this type of engine, proper placement is crucial. Ensure horizontal symmetry and carefully consider the front and rear positioning. Front-mounted engines "pull," while rear-mounted engines "push." For optimal performance and stability, aim to align the center of thrust as close as possible to the center of mass.
+
 Choosing the correct engine depends on several factors, but the most important to consider are:
 * How much thrust will I get per power core?
 * How heavy is the engine?
