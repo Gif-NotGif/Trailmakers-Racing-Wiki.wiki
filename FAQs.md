@@ -1,13 +1,27 @@
 > [!NOTE]
 > This page is a work in progress
 
-> Q: Why is my car slow?
 
+<details>
+<summary>Why is my car slow?</summary>
+<br>
+Answer Here
+</details>
 
-> Q: Why can't I turn quickly?
+<details>
+<summary>Why can't I turn quickly</summary>
+<br>
+Answer Here
+</details>
 
+<details>
+<summary> Why does my car keep spinning out?</summary>
+<br>
+Answer Here
+</details>
 
-> Q: Why does my car keep spinning out?
-
-
-> Q: I have lots of engines. Why can't I get faster?
+<details>
+<summary>I have lots of engines. Why can't I get faster?</summary>
+<br>
+Answer Here
+</details>
