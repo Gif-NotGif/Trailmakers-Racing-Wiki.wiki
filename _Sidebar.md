@@ -9,8 +9,4 @@
 ### [Weight](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Weight)
 ### [Tips and Tricks](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Advanced-Tips-and-Tricks)
 
-## Resources
-### [Parts and Construction Catalog](https://steamcommunity.com/sharedfiles/filedetails/?id=2675367781)
-
-
 [<img src="https://github.com/user-attachments/assets/3fdfa76e-0639-4973-98f6-f5d5d77e75b2" width=40% height=40%>](https://discord.com/invite/PVnyQ9DHZv)
