@@ -2,26 +2,41 @@
 > This page is a work in progress
 
 
-<details>
-<summary>Why is my car slow?</summary>
-<br>
-Answer Here
-</details>
+Use this guide to address common issues you may encounter with your vehicle.
 
-<details>
-<summary>Why can't I turn quickly</summary>
-<br>
-Answer Here
-</details>
+### **Understeer**
+- **Symptoms:** Vehicle resists turning or has a wide turning radius.
+- **Fixes:**
+  - Increase front downforce
+  - Increase the angle of your control surfaces or front wheel hinges.
+  - Shift weight to the rear
+  - Reduce rear downforce
 
-<details>
-<summary> Why does my car keep spinning out?</summary>
-<br>
-Answer Here
-</details>
+### **Oversteer**
+- **Symptoms:** Vehicle turns too sharply, potentially spinning out.
+- **Fixes:**
+  - Reduce front downforce
+  - Increase rear downforce
+  - Reduce the angle of control surfaces or wheel hinges
+  - Shift weight toward the front
 
-<details>
-<summary>I have lots of engines. Why can't I get faster?</summary>
-<br>
-Answer Here
-</details>
+### **Flipping Over**
+- **Symptoms:** Vehicle flips during sharp turns or at high speeds.
+- **Fixes:**
+  - Lower the center of gravity
+  - Widen the wheelbase
+  - Increase overall downforce
+  - Prevent wheel skipping by introducing a [negative wheel camber](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Tips-and-Tricks#wheel-cambering)
+
+### **Slow Acceleration**
+- **Symptoms:** Vehicle struggles to pick up speed quickly.
+- **Fixes:**
+  - Use a more powerful engine or propulsion system, such as a jet or propeller
+  - Reduce overall vehicle weight by removing unnecessary parts and/or replacing them with lighter weight components
+  - Ensure wheels or thrusters are properly aligned for maximum efficiency
+
+### **Low Top Speed**
+- **Symptoms:** Vehicle cannot reach competitive speeds.
+- **Fixes:**
+  - Optimize aerodynamics by reducing drag with smoother slopes and fewer exposed surfaces.
+  - Minimize unnecessary components that add weight.
