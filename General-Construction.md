@@ -21,9 +21,6 @@ Downforce helps maintain traction and control by keeping the vehicle grounded. I
 By carefully considering these factors, you can build a car that excels in both speed and control, delivering high performance on the track. With this in mind, let's begin constructing a competitive vehicle from the ground up.
 
 # Building Guide
-To follow along with this guide, you can download the example vehicle here
-
-[View Example](../blob/main/Examples/building_guide_example.png)
 
 ## Step 1: Choose a League
 
@@ -71,7 +68,7 @@ Connect all components using efficient, lightweight parts. For additional guidan
 
 ## Step 5: Add Aerodynamics
 
-Enhance your vehicle's speed and efficiency by reducing drag through careful aerodynamic design.
+Enhance your vehicle's speed and efficiency by reducing drag through careful aerodynamic design. Refer to the [**Aerodynamics**](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Aerodynamics) section for guidance.
 
 ### Aerodynamics Checklist:
 - **Fill All Gaps:** Ensure all gaps in the chassis are covered to eliminate drag points.
@@ -106,3 +103,9 @@ With these final tweaks, your vehicle will be ready to compete in any league. Go
 
 # Troubleshooting
 Explore our [FAQs section](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/FAQs) for solutions to common questions, or join our [Discord community](https://discord.com/invite/PVnyQ9DHZv) where we’re happy to provide personalized assistance!
+
+# Example
+
+You can download the example vehicle used in this building guide here. [View Example](../blob/main/Examples/building_guide_example.png)
+
+![image](https://github.com/user-attachments/assets/1450e948-5508-498c-972b-4f4aabb35187)
