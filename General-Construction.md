@@ -1,7 +1,7 @@
 > [!NOTE]
 > This page is a work in progress
 
-# Building Guide
+# General Mechanics
 
 When designing a competitive vehicle, there are four key factors to consider:
 
@@ -21,4 +21,23 @@ Selecting the right engine or propulsion system is critical. _**Thrusters and pr
 
 Downforce helps maintain traction and control by keeping the vehicle grounded. Insufficient downforce may result in loss of steering or instability at high speeds, while _**excessive downforce can create unnecessary drag, reducing speed**_. _**Adding downforce to the front of a car will make turning faster**_, _**while adding downforce to the rear of a car will prevent spinning out**_. Striking the right balance is key to optimizing performance. 
 
-By carefully considering these factors, you can build a car that excels in both speed and control, delivering high performance on the track.
+By carefully considering these factors, you can build a car that excels in both speed and control, delivering high performance on the track. With this in mind, let's begin constructing a competitive vehicle from the ground up.
+
+# Building Guide
+
+### Choose a League
+
+
+### Select a Propulsion System
+
+
+### Build a Frame
+
+
+### Add Aerodynamics
+
+
+### Control Surfaces
+
+
+### Tuning
