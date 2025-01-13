@@ -36,3 +36,4 @@ Use this guide to address common issues you may encounter with your vehicle.
 - **Fixes:**
   - Optimize aerodynamics by reducing drag with smoother slopes and fewer exposed surfaces.
   - Minimize unnecessary components that add weight.
+  - If you have a *lot* of engines, consider removing them and focusing on a lightweight, aerodynamic design instead
