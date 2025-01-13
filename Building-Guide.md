@@ -48,7 +48,7 @@ Arrange the core components of your vehicle in the design workspace. Focus on **
 ### Component Placement Guidelines:
 
 - **Wheels**: Space them far enough apart to ensure stability. Refer to the [Wheels](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction#wheels-and-traction) section for guidance on selecting the proper wheel type.
-- **Cockpit**: Place it near the center of the vehicle, ideally close to the anticipated center of mass. Refer to the [Weight](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Weight) page for guidance on the most efficient cockpit selections.
+- **Cockpit**: Place it near the center of the vehicle, ideally close to the anticipated center of mass, though this isn't necessary. Refer to the [Weight](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Weight) page for guidance on the most efficient cockpit selections.
 - **Spoilers**: Add spoilers at the front and rear of the vehicle. Refer to the [Downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction) page for detailed guidance.
 - **Control Surfaces**: Include elements like ailerons and fins. Check the [Downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction) page for additional details.
 - **Engines**: Position engines strategically to ensure balanced thrust. For more information, refer to the [Engines and Thrust]
