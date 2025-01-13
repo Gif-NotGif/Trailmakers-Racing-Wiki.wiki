@@ -1,6 +1,3 @@
-> [!NOTE]
-> This page is a work in progress
-
 # General Mechanics
 
 When designing a competitive vehicle, there are four key factors to consider:
@@ -24,20 +21,81 @@ Downforce helps maintain traction and control by keeping the vehicle grounded. I
 By carefully considering these factors, you can build a car that excels in both speed and control, delivering high performance on the track. With this in mind, let's begin constructing a competitive vehicle from the ground up.
 
 # Building Guide
+> [!NOTE]
+> This section is a work in progress
 
-### Choose a League
+## Step 1: Choose a League
 
+Decide which league you want your vehicle to race in. Leagues set the power core limits for your vehicle. Based on your selected league, aim to optimize your use of power cores to stay competitive with other vehicles in the same league.
 
-### Select a Propulsion System
+### Available Leagues:
+- **0 Power Cores**
+- **1 Power Core**
+- **5 Power Cores**
+- **10 Power Cores**
+- **15 Power Cores**
+- **30 Power Cores**
+- **30+ Power Cores**
 
+## Step 2: Select a Propulsion System
 
-### Build a Frame
+Choose an engine type that best aligns with your league and racing requirements. For guidance on selecting the right engine, refer to the [Engines and Thrust](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Engines-and-Thrust) page.
 
+For this example, we will be using a **propeller-powered car**.
 
-### Add Aerodynamics
+## Step 3: Lay Out Components
 
+Arrange the core components of your vehicle in the design workspace. Focus on **placement only** at this stage—do not worry about connections yet.
 
-### Control Surfaces
+### Component Placement Guidelines:
 
+- **Wheels**: Space them far enough apart to ensure stability. Refer to the [Wheels](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction#wheels-and-traction) section for guidance on selecting the proper wheel type.
+- **Cockpit**: Place it near the center of the vehicle, ideally close to the anticipated center of mass. Refer to the [Weight](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Weight) page for guidance on the most efficient cockpit selections.
+- **Spoilers**: Add spoilers at the front and rear of the vehicle. Refer to the [Downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce) page for detailed guidance.
+- **Control Surfaces**: Include elements like ailerons and fins. Check the [Downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce) page for additional details.
+- **Engines**: Position engines strategically to ensure balanced thrust. For more information, refer to the [Engines and Thrust](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Engines-and-Thrust) page.
 
-### Tuning
+## Step 4: Build the Chassis
+
+Connect all components using efficient, lightweight parts. For additional guidance, refer to the [Weight](#) page.
+
+### Tips for Building the Chassis:
+- **Use Lightweight Pieces**: Lighter components help improve acceleration and overall performance.
+- **Ensure Proper Weight Distribution**: Balance the weight of your vehicle to maximize stability during races.
+- **Streamline the Design**: Minimize exposed surfaces to reduce drag and enhance aerodynamics.
+
+## Step 5: Add Aerodynamics
+
+Enhance your vehicle's speed and efficiency by reducing drag through careful aerodynamic design.
+
+### Aerodynamics Checklist:
+- **Fill All Gaps:** Ensure all gaps in the chassis are covered to eliminate drag points.
+- **Use 1x4 Slope Pieces:** Apply 1x4 slope pieces on all exposed surfaces to minimize drag and improve airflow.
+
+By streamlining the vehicle's shape, you can significantly boost performance and maintain higher speeds during races.
+
+## Step 6: Tuning
+
+Fine-tune your vehicle to achieve peak performance on the track.
+
+### Tuning Checklist:
+1. **Test Drive:** 
+   - Observe how the vehicle handles turning, acceleration, braking, and overall stability.
+2. **Adjust Hinges & Control Surfaces:** 
+   - Modify angles to improve steering response or enhance stability during high-speed maneuvers.
+3. **Optimize Logic Settings:** 
+   - Configure automated features such as steering assists, boost management, or downforce control.
+4. **Refine Weight Distribution:** 
+   - Shift components to balance the vehicle and improve handling.
+
+---
+
+### Tips for Success:
+- **Save Progress:** Save your designs frequently to prevent data loss.
+- **Iterate:** Don’t hesitate to revisit earlier steps to make adjustments based on test results.
+- **Experiment:** Explore different engine setups, aerodynamic configurations, and chassis layouts for varied performance outcomes.
+
+With these final tweaks, your vehicle will be ready to compete in any league. Good luck!
+
+# Troubleshooting
+Explore our [FAQs section](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/FAQs) for solutions to common questions, or join our [Discord community](https://discord.com/invite/PVnyQ9DHZv) where we’re happy to provide personalized assistance!
