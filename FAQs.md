@@ -37,4 +37,11 @@ Use this guide to address common issues you may encounter with your vehicle.
   - Increase overall downforce
   - Prevent wheel skipping by introducing a [negative wheel camber](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Advanced-Tips-and-Tricks#wheel-cambering)
 
+### **Losing Speed in Turns**
+- **Symptoms:** Vehicle slows down while cornering.
+- **Fixes:**
+  - Reduce weight
+  - Decrease steering angle
+  - Switch to more powerful engines
+  - Increase downforce to prevent skidding/slipping
 
