@@ -5,6 +5,7 @@ Use this guide to address common issues you may encounter with your vehicle.
 - **Fixes:**
   - [Optimize aerodynamics](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Aerodynamics) by reducing drag with smoother slopes and fewer exposed surfaces
   - [Minimize unnecessary components that add weight](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Weight)
+  - [Decrease overall downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction)
   - If you have a *lot* of engines, consider removing them and focusing on a lightweight, aerodynamic design instead
 
 ### **Slow Acceleration**
