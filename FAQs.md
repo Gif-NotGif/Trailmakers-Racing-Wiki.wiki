@@ -12,7 +12,7 @@ Use this guide to address common issues you may encounter with your vehicle.
 - **Symptoms:** Vehicle cannot turn while at top speed, forcing the driver to brake.
 - **Fixes:**
   - [Increase overall downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction)
-  - See [Understeer](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction)
+  - See [Understeer](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/FAQs#understeer)
 
 
 ### **Slow Acceleration**
