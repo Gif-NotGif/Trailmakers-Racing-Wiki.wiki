@@ -107,4 +107,5 @@ Explore our [FAQs section](https://github.com/JMill585/Trailmakers-Racing-Wiki/w
 
 You can download the example vehicle used in this building guide here. [View Example](../blob/main/Examples/building_guide_example.png)
 
-![image](https://github.com/user-attachments/assets/1450e948-5508-498c-972b-4f4aabb35187)
+![Blueprint_202501131927537921](https://github.com/user-attachments/assets/b13d5ce6-58f1-47e7-851f-0ee6df1134fb)
+
