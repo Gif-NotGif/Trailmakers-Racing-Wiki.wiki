@@ -36,6 +36,6 @@ Use this guide to address common issues you may encounter with your vehicle.
   - Lower the center of gravity
   - Widen the wheelbase
   - Increase overall downforce
-  - Prevent wheel skipping by introducing a [negative wheel camber](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Tips-and-Tricks#wheel-cambering)
+  - Prevent wheel skipping by introducing a [negative wheel camber](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Advanced-Tips-and-Tricks#wheel-cambering)
 
 
