@@ -12,7 +12,6 @@ Use this guide to address common issues you may encounter with your vehicle.
 - **Fixes:**
   - Use a more powerful engine or propulsion system, such as a jet or propeller
   - Reduce overall vehicle weight by removing unnecessary parts and/or replacing them with lighter weight components
-  - Ensure wheels or thrusters are properly aligned for maximum efficiency
 
 ### **Understeer**
 - **Symptoms:** Vehicle resists turning or has a wide turning radius.
