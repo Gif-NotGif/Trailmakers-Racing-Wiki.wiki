@@ -8,6 +8,13 @@ Use this guide to address common issues you may encounter with your vehicle.
   - [Decrease overall downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction)
   - If you have a *lot* of engines, consider removing them and focusing on a lightweight, aerodynamic design instead
 
+### **Need to Slow Down to Turn**
+- **Symptoms:** Vehicle cannot turn while at top speed, forcing the driver to brake.
+- **Fixes:**
+  - [Increase overall downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction)
+  - See 
+
+
 ### **Slow Acceleration**
 - **Symptoms:** Vehicle struggles to pick up speed quickly.
 - **Fixes:**
