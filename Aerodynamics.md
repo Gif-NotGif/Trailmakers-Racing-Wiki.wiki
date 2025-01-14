@@ -22,19 +22,18 @@ The sloped or curved surfaces of aerodynamic blocks can restrict certain connect
 Aerodynamic components, particularly 1x4 slopes, generate downforce based on your speed. By angling all the pieces downward, they collectively create a net downforce. To minimize this effect, consider staggering the orientation of your pieces. This helps ensure that the forces counteract each other for a more balanced result.
 
 ## How to Use Aerodynamic Blocks Effectively
-**- Orient Slopes Forward**
+### **- Orient Slopes Forward**
 
 Always face the sloped or curved surface towards the front of the vehicle. This configuration minimizes air resistance, allowing your vehicle to maintain higher speeds. If the block is placed with the slope or curve facing any other direction, it won't provide a drag advantage. In fact, in such orientations, the block will generate as much drag as a standard Frame block, negating the aerodynamic benefit.
 
-**- Expose as Few Surfaces as Possible**
+### **- Expose as Few Surfaces as Possible**
+The more surfaces exposed to airflow, the more drag your vehicle will experience. Aim to keep the outer profile smooth and streamlined. When you turn on the aerodynamic view, your goal is to see as few arrows as possible. Each arrow represents an exposed surface that is catching air and creating drag. Gaps and jutting pieces create drag, slowing your vehicle down. By filling in gaps and ensuring that no parts stick out unnecessarily, you can minimize drag and keep your vehicle sleek.
 
-The more surfaces exposed to airflow, the more drag your vehicle will experience. Aim to keep the outer profile smooth and streamlined. When you turn on the aerodynamic view, your goal is to see as few arrows as possible. Each arrow represents an exposed surface that is catching air and creating drag.
+| This build has multiple exposed surfaces. This would cause extra drag, slowing down your vehicle | This build fills in the gaps, which greatly reduces the total drag.| This build adds slopes in front to reduce the drag of the exposed surfaces, reducing the drag even further |
+| -------- | ------- | -- |
+| ![image](https://github.com/user-attachments/assets/d2f43ebe-8841-4b56-9275-29107f3c663a) | ![image](https://github.com/user-attachments/assets/e724ecf9-264b-4cf0-8d83-939390250dbc) | ![image](https://github.com/user-attachments/assets/d16aa244-381e-44eb-8782-f5ea99351c77) |
 
-**- Fill in Gaps & Avoid Protrusions**
-
-Gaps and jutting pieces create drag, slowing your vehicle down. By filling in gaps and ensuring that no parts stick out unnecessarily, you can minimize drag and keep your vehicle sleek.
-
-**- Leverage Downforce for Stability**
+### **- Leverage Downforce for Stability**
 
 Some longer aerodynamic blocks, such as the 1x3 or 1x4, can be oriented downward to create downforce. This is particularly useful when you want to improve vehicle stability, especially at high speeds.
 
@@ -44,7 +43,7 @@ Some longer aerodynamic blocks, such as the 1x3 or 1x4, can be oriented downward
 | ![image](https://github.com/user-attachments/assets/0965985a-d88c-456c-ba6b-458a22ad316b)  | ![image](https://github.com/user-attachments/assets/a6a4306d-57b3-4e4a-92b6-3905e8e4dd26)
 
 # Effective Aerodynamic pieces
-When optimizing your builds for speed and efficiency, these aerodynamic pieces stand out as the most effective:
+When optimizing your builds for speed and efficiency, these aerodynamic pieces stand out as the most effective. They provide more drag reduction than any other blocks:
 
 ![image](https://github.com/user-attachments/assets/e8f6c0cd-5bcb-44a7-893e-d0645d723717)
 
