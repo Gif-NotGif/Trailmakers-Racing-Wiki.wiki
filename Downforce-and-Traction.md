@@ -26,7 +26,7 @@ These are best placed at the front and rear of your vehicle, making sure to bala
 
 ## Active Aero
 
-The second category of downforce is provided by 'active' aerodynamic blocks. These blocks are able to change their aerodynamic properties while in use. Blocks such as Ailerons, Fins, and Hinges/Servos can be used to achieve this functionality. 
+The second category of downforce is provided by 'active' aerodynamic blocks. These blocks are able to change their aerodynamic properties while in use. Blocks such as Ailerons, Fins, and Hinges/Servos can be used to achieve this functionality. With active aero surfaces, the amount of downforce they produce is proportional to your speed. The faster you go, the more downforce they produce.
 
 ![image](https://github.com/user-attachments/assets/ffa1c486-aee5-4f6b-a044-74a6da282d7e)
 
@@ -34,14 +34,21 @@ Active aero can either be used alone, or in conjunction with static aero. Active
 
 There are several techniques you can take advantage of when using active aero:
 
-* Asymmetric downforce
+* ### Asymmetric downforce
 This technique involves creating more downforce on one side of the vehicle than the other in order to achieve a faster turn rate. For example, in order to turn to the right, you would activate downforce on the right side of the vehicle and vice versa.
 
-* Drag Reduction Systems (DRS)
+![image](https://github.com/user-attachments/assets/f424e02e-5953-43c9-95c3-1804a8a80585)
+
+* ### Drag Reduction Systems (DRS)
 This technique involves de-activating downforce when it is not needed in order to reduce drag, which allows for a higher top speed. This can be achieved by de-activating all sources of active aero while the vehicle is not turning.
 
-* Logic Controlled Stability
+![image](https://github.com/user-attachments/assets/a4d21108-880c-42e7-b58f-2bb0ed52e726)
+
+
+* ### Logic Controlled Stability
 This technique involves using logic blocks to correct for instability. For instance, a pair of sideways-facing speed sensors can be used to detect horizontal movement and activate rear downforce to prevent oversteer.
+
+![image](https://github.com/user-attachments/assets/7b1066e5-4f1f-4a7e-af03-32bf7ede52e6)
 
 # Balancing Downforce
 Downforce has a large impact on vehicle stability. A vehicle with front-heavy downforce will tend to experience oversteer, while a vehicle with rear-heavy downforce will tend to experience understeer. It is **crucial** to balance these! Enabling the Forces view in the builder will allow you to view these forces. It is generally recommended to keep the Center of Downforce near to the Center of Mass.
