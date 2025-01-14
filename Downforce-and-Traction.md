@@ -95,7 +95,7 @@ Steering is achieved using aerodynamic control surfaces to direct airflow and tu
 
 ## Traction
 
-For steering to be effective, it's crucial for your wheels to have sufficient downforce. Refer to the [Guide on Downforce](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction) for additional assistance.
+For steering to be effective, it's crucial for your wheels to have sufficient downforce. Refer back to the [Downforce Section](https://github.com/JMill585/Trailmakers-Racing-Wiki/wiki/Downforce-and-Traction) for additional assistance.
 
 Additionally, ensure that your wheels aren't skipping or sliding, as this can cause energy loss and reduce your speed. You can identify this issue during test drives by watching for signs such as:
 
