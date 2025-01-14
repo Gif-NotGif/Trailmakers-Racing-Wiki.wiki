@@ -18,17 +18,17 @@ Use this guide to address common issues you may encounter with your vehicle.
 - **Symptoms:** Vehicle resists turning or has a wide turning radius.
 - **Fixes:**
   - Increase front downforce
-  - Increase the angle of your control surfaces or front wheel hinges.
   - Shift weight to the rear
   - Reduce rear downforce
+  - Increase the angle of your control surfaces or front wheel hinges.
 
 ### **Oversteer**
 - **Symptoms:** Vehicle turns too sharply, potentially spinning out.
 - **Fixes:**
-  - Reduce front downforce
   - Increase rear downforce
-  - Reduce the angle of control surfaces or wheel hinges
   - Shift weight toward the front
+  - Reduce front downforce
+  - Reduce the angle of control surfaces or wheel hinges
 
 ### **Flipping Over**
 - **Symptoms:** Vehicle flips during sharp turns or at high speeds.
