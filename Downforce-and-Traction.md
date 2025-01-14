@@ -54,5 +54,58 @@ Downforce has a large impact on vehicle stability. A vehicle with front-heavy do
 |![image](https://github.com/user-attachments/assets/475f415b-0ae5-4a0b-8d80-c65dc61a77ac)|![image](https://github.com/user-attachments/assets/a0dafc62-b4d9-400f-9b46-1a8339532aed) |![image](https://github.com/user-attachments/assets/f4a373ac-c345-4d1f-ab2b-4e3ce1c5e3e8) |
 
 # Wheels and Traction
+When designing a race vehicle, **wheels** play a critical role. There are several key elements to consider to ensure optimal performance:
+
+## Wheel Types
+![image](https://github.com/user-attachments/assets/e11d527f-b0af-41da-a6f5-70ea3a79b5c8)
+
+| **Name**               | **Weight**      | **Dimensions**             | **Description**                                                               |
+|-------------------------|-----------------|----------------------|---------------------------------------------------------------------------------|
+| **Offroad Wheel**       | 10kg| 3x3x2     | Good choice for offroad tracks. |
+| **Racing Wheel**        | 10kg| 3x3x2  | Excellent choice for paved tracks. Lots of traction.|
+| **Monster Truck Wheel** |25kg| 7x7x4     | Oversized and slow. May be a good choice for rock crawling. |
+| **Go-kart Wheel**       | 2kg| 3x3x1      | Small and slow.  |
+| **Slim Wheel**          | 1.5kg| 3x3x1| Low traction. Can be VERY fast when powered with thrust. Difficult to control. |
+| **Drag Racing Wheel**   | 20kg| 5x5x4| Big, heavy, and slow. Almost never useful. |
+| **Truck Wheel**         | 15kg| 5x5x2| Big and durable. Can be fast when used with thrusters. Slow when used with engines. |
+| **Spiked Wheel**        | 10kg| 3x3x2       | Good choice for offroad tracks.  |
+| **Motorcycle Wheel**    | 7.5kg| 3x3x1         | Good all-around tire. Good for both offroad and on-road. Less traction than racing wheels. |
+
+## Steering Methods
+
+### 1. Direct Hinges
+This is the simplest way to set up steering for your vehicle. Connect a hinge directly to the wheel's connection point for basic and effective steering.
+
+![image](https://github.com/user-attachments/assets/efe625f8-f8a0-47a0-af30-d3c581159c37)
+
+### 2. In-line Hinges
+Position the hinge behind the wheel. This setup allows for greater wheel travel and can also reduce the aerodynamic profile of the vehicle.
+
+![image](https://github.com/user-attachments/assets/1b5edb59-9c80-4a31-9f6d-eb2d1936cfff)
+
+### 3. Servo Steering
+Attach the wheels to a servo for near-instant steering. You may instead utilize an aiming servo for mouse-based steering inputs, enabling more accurate navigation.
+
+![image](https://github.com/user-attachments/assets/defdebe5-1513-4414-a4d7-fc191f46145c)
+
+### 4. Aerodynamic Steering
+Steering is achieved using aerodynamic control surfaces to direct airflow and turn the vehicle. This method can be used alone or in combination with traditional wheel steering for enhanced maneuverability.
+
+![image](https://github.com/user-attachments/assets/aa5be4f6-96e9-4333-b815-aba1fb38f248)
+
+## Traction
+
+For steering to be effective, it's crucial for your wheels to have sufficient downforce. Refer to the [Guide on Downforce](#) for additional assistance.
+
+Additionally, ensure that your wheels aren't skipping or sliding, as this can cause energy loss and reduce your speed. You can identify this issue during test drives by watching for signs such as:
+
+- **Tire skidding sounds** while turning.
+- **Smoke from the wheels** during maneuvers.
+
+If you notice any of these signs, investigate and address the issue to improve traction and maintain optimal performance.
+
+## Suspension
+Suspension is generally not needed for paved tracks. However, if you are designing an offroad car, suspension will ensure your car remains intact and doesn't break itself apart during the race.
+
 > [!NOTE]
 > This section is a work in progress
