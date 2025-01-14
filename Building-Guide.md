@@ -65,6 +65,9 @@ Connect all components using efficient, lightweight parts. For additional guidan
 - **Ensure Proper Weight Distribution**: Balance the weight of your vehicle to maximize stability during races.
 - **Streamline the Design**: Minimize exposed surfaces to reduce drag and enhance aerodynamics.
 
+> [!TIP]
+> It is CRUTIAL to minimize drag. Enable the Aerodynamics view and fill in ALL gaps you are able to.
+
 ![image](https://github.com/user-attachments/assets/2a262aa6-f5a4-409a-b42f-5cb2577653ec)
 
 ## Step 5: Add Aerodynamics
