@@ -36,6 +36,7 @@ It is important to maximize your thrust-to-power-core ratio. Vehicles with highe
 
 It may be helpful to refer to the information below to make your engine selection:
 
+### Thruster Chart
 Engine | Power Cores | Weight (kg) | In-game Power | Avg Thrust (kg) | Thrust to Power Core | Thrust to Power | Thrust to Weight
 -- | -- | -- | -- | -- | -- | -- | --
 Large Jet | 4 | 40 | 800 | 285.55 | 71.39 | 0.357 | 7.14
