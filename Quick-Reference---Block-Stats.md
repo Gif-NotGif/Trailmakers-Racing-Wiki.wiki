@@ -17,6 +17,7 @@ Rocket Thruster | 1 | 9.8 | 60 | 21.425 | 21.43 | 0.357 | 2.19
 
 # Aerodynamics
 
+Various blocks ranked in order of percentage improvement over the baseline:
 Block | Speed | Drag Time (1km)
 -- | -- | --
 Baseline | 0% | 0%
