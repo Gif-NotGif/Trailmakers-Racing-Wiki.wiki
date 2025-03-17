@@ -46,7 +46,7 @@ Some longer aerodynamic blocks, such as the 1x3 or 1x4, can be oriented downward
 When optimizing your builds for speed and efficiency, these aerodynamic pieces stand out as the most effective. They provide more drag reduction than any other blocks:
 
 
-Block | Speed Improvement Percentage | Drag Time (1km) Improvement Percentage
+Block | Speed Improvement Percentage | 1km Drag Time Improvement Percentage
 -- | -- | --
 Baseline | 0% | 0%
 Slim Wheels | 21% | 2%
