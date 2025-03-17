@@ -16,3 +16,38 @@ Rocket Thruster | 1 | 9.8 | 60 | 21.425 | 21.43 | 0.357 | 2.19
 |--|--|
 
 # Aerodynamics
+
+Block | Speed | Drag Time (1km)
+-- | -- | --
+Baseline | 0% | 0%
+Slim Wheels | 21% | 2%
+Racing wheel | 35% | 31%
+1x1 wedge | 47% | 30%
+1X4 Rounded | 48% | 29%
+Spoilers | 48% | 29%
+narrow windshowls | 49% | 30%
+LCD panel | 49% | 30%
+sleek windshield | 49% | 30%
+Shield | 50% | 30%
+headlights | 50% | 30%
+Corner Bracket | 50% | 30%
+1x2 wedge | 54% | 32%
+*Long hood | 58% | 39%
+Rounded wedge corner 2x2 | 62% | 37%
+4x4x1 wedge corner | 62% | 35%
+1x3 rounded | 62% | 35%
+2x2x1 wedge corner | 63% | 35%
+Ailerons | 64% | 35%
+1x2 cone | 64% | 36%
+Skis Backward | 64% | 35%
+Rounded Corner | 64% | 35%
+1x3 | 64% | 33%
+Friction Pads | 64% | 30%
+Rounded Corner Sideways | 68% | 36%
+1X4 Rounded Sideways | 72% | 38%
+Skis Forward | 72% | 38%
+Flat windshield | 73% | 38%
+*Modern Hood | 74% | 38%
+1x4 | 74% | 39%
+
+![image](https://github.com/user-attachments/assets/823882c1-a427-4bb2-b801-4612d84f5ca2)
