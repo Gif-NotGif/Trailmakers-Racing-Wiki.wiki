@@ -52,4 +52,4 @@ Flat windshield | 73% | 38%
 *Modern Hood | 74% | 38%
 1x4 | 74% | 39%
 
-![image](https://github.com/user-attachments/assets/823882c1-a427-4bb2-b801-4612d84f5ca2)
+![Speed and Drag Time (1km) (2)](https://github.com/user-attachments/assets/1c124827-4b96-4cee-9d8b-25576949176f)
