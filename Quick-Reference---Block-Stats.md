@@ -25,9 +25,9 @@ Baseline | 0% | 0%
 Slim Wheels | 21% | 2%
 Racing wheel | 35% | 31%
 1x1 wedge | 47% | 30%
-1X4 Rounded | 48% | 29%
+1X4 Rounded Sideways | 48% | 29%
 Spoilers | 48% | 29%
-narrow windshowls | 49% | 30%
+narrow windshield | 49% | 30%
 LCD panel | 49% | 30%
 sleek windshield | 49% | 30%
 Shield | 50% | 30%
@@ -46,7 +46,7 @@ Rounded Corner | 64% | 35%
 1x3 | 64% | 33%
 Friction Pads | 64% | 30%
 Rounded Corner Sideways | 68% | 36%
-1X4 Rounded Sideways | 72% | 38%
+1X4 Rounded | 72% | 38%
 Skis Forward | 72% | 38%
 Flat windshield | 73% | 38%
 *Modern Hood | 74% | 38%
