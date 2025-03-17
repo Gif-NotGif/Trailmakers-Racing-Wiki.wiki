@@ -79,7 +79,7 @@ Flat windshield | 73% | 38%
 *Modern Hood | 74% | 38%
 1x4 | 74% | 39%
 
-![Speed and Drag Time (1km) (1)](https://github.com/user-attachments/assets/962da726-644f-481f-9643-41beca08fd68)
+![Speed and Drag Time (1km) (2)](https://github.com/user-attachments/assets/b37fbb25-99fe-4070-965e-6a8cb7cc8bcf)
 
 # Tips
 ### Filling Gaps
