@@ -5,7 +5,7 @@
 
 This Wiki is intended for players who already have a basic understanding of game mechanics, and want to construct faster vehicles. By following this guide, you can learn how to create a vehicle capable of **contending with world record holders**.
 
-<img src="https://github.com/user-attachments/assets/c1110eac-6493-4c60-9e91-98085da600b4" width=50% height=50%>
+![20992B~1](https://github.com/user-attachments/assets/3208ebfc-50e6-4a59-8262-67ff03d02435)
 
 # Get Started
 
